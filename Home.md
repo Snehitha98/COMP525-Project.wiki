@@ -14,6 +14,7 @@ Generally the project will be working with strings, lists and dictionaries. To p
 5. New Python Packages - Carlo Capuz
 
 To be able to represent data effectively, we are thinking of using the Altair package. This package will help us visualize data through graphs and charts. We also want to use the Pandas library. This library will help us present our data in an organized manner. Instead of having the output on a terminal, we are planning on using Pandas to represent our data properly, like having our data in a dataframe. In addition to having a proper table, we are also planning on using Altair for data visualization. We wanted to have a chart or a graph to help the users see the data.
+
 _**references:**_
 * https://altair-viz.github.io/getting_started/overview.html
 * https://pandas.pydata.org/pandas-docs/stable/getting_started/index.html#getting-started
