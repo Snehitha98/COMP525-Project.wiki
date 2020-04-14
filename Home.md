@@ -12,6 +12,7 @@ The project processes New York City’s Airbnb listings. The dataset consists of
 Generally the project will be working with strings, lists and dictionaries. To process the data, It will utilize an accumulator pattern and iteration with strings, lists and dictionaries. We will be applying concatenation for string formatting. We will also be working with files. We are going to be reading data from a CSV file and will be writing to a CSV file. We will also use aggregate functions to be able to simplify a huge amount of data.
 
 5. New Python Packages - Carlo Capuz
+
 To be able to represent data effectively, we are thinking of using the Altair package. This package will help us visualize data through graphs and charts. We also want to use the Pandas library. This library will help us present our data in an organized manner. Instead of having the output on a terminal, we are planning on using Pandas to represent our data properly, like having our data in a dataframe. In addition to having a proper table, we are also planning on using Altair for data visualization. We wanted to have a chart or a graph to help the users see the data.
 _**references:**_
 * https://altair-viz.github.io/getting_started/overview.html
