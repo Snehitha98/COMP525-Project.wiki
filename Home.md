@@ -2,7 +2,7 @@
 
 1. Motivation - Snehitha Mamidi
 
-The project what we decided is based on my personal experience. When I came to US for the first time it became difficult for me to have a place to stay.so, the only option I have is airbnb. I just booked the airbnb but it is not that good and it doesn't value for my money.I think that this project will be very useful for people who come to new place or need a place to stay. It provides all the information about the airbnb like room type which they prefer, highest reviewed airbnb and also the price matters a lot and also the location which they prefer to stay. This project gives information based on the user preference. 
+The project we decided is based on my personal experience. When I came to the U.S. for the first time, it became difficult for me to have a place to stay. So, the only option I have is Airbnb. I just booked the Airbnb but it is not that good and it doesn't value for my money. I think that this project will be very useful for people who come to a new place or need a place to stay. It provides all the information about the Airbnb information like room type which they prefer, highest reviewed Airbnb. Price matters a lot and the location which they prefer to stay. This project gives information based on the user's preference.
 
 2. Objectives - Carlo Capuz
 * Organizes data into a more structured format for readability
