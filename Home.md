@@ -12,7 +12,7 @@ The project we decided is based on my personal experience. When I came to the U.
 
 3. Approach/Methodology - Carlo Capuz
 
-The project processes New York City’s Airbnb listings. The dataset consists of metrics and information regarding Airbnb listings in New York City. It contains information to find out about a specific Airbnb listing, geographical availability, required metrics to form predictions and draw conclusions. The dataset is collected from a website called Inside Airbnb - an independent, non-commercial open source data tool.
+The project processes New York City’s Airbnb listings. We acquired the dataset through a website called Kaggle. The dataset consists of metrics and information regarding Airbnb listings in New York City. It contains information to find out about a specific Airbnb listing, geographical availability, required metrics to form predictions and draw conclusions. The dataset is collected from a website called Inside Airbnb - an independent, non-commercial open source data tool.
 
 Generally the project will be working with strings, lists and dictionaries. To process the data, It will utilize an accumulator pattern and iteration with strings, lists and dictionaries. We will be applying concatenation for string formatting. We will also be working with files. We are going to be reading data from a CSV file and will be writing to a CSV file. We will also use aggregate functions to be able to simplify a huge amount of data.
 
