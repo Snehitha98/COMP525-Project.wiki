@@ -16,7 +16,7 @@ The project processes New York City’s Airbnb listings. The dataset consists of
 
 Generally the project will be working with strings, lists and dictionaries. To process the data, It will utilize an accumulator pattern and iteration with strings, lists and dictionaries. We will be applying concatenation for string formatting. We will also be working with files. We are going to be reading data from a CSV file and will be writing to a CSV file. We will also use aggregate functions to be able to simplify a huge amount of data.
 
-**source:**https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data#AB_NYC_2019.csv
+**source**:https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data#AB_NYC_2019.csv
 
 4. Expected Results - Snehitha Mamidi
 
