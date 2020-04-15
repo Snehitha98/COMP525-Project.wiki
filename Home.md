@@ -6,8 +6,8 @@ The project we decided is based on my personal experience. When I came to the U.
 
 2. Objectives - Carlo Capuz
 * Organizes data into a more structured format for readability
-* Sorts data to user’s preference
-* Compiles data into user’s desired output
+* Sorts data according to desired output
+* Compiles data into user’s preference
 * Constructs organized output
 
 3. Approach/Methodology - Carlo Capuz
