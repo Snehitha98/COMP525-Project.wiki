@@ -16,6 +16,8 @@ The project processes New York City’s Airbnb listings. The dataset consists of
 
 Generally the project will be working with strings, lists and dictionaries. To process the data, It will utilize an accumulator pattern and iteration with strings, lists and dictionaries. We will be applying concatenation for string formatting. We will also be working with files. We are going to be reading data from a CSV file and will be writing to a CSV file. We will also use aggregate functions to be able to simplify a huge amount of data.
 
+**source:**https://www.kaggle.com/dgomonov/new-york-city-airbnb-open-data#AB_NYC_2019.csv
+
 4. Expected Results - Snehitha Mamidi
 
 In order to process the data of airbnb listings, we will be using spreadsheet functions to process data. By using spreadsheet functions we can filter and sort the data to find the results. We can make calculations in the spreadsheet by using some formulas. For this airbnb data we can sort the data like room type, for this we can use IF function in spreadsheet to get how many numbers of same room types are there in the city. We can also sort the price of the airbnb from smallest to largest in the spreadsheet. There is another option like we can find the average price of all the airbnb's in a particular neighborhood, for this we can use the average function to find out the results. We will be having an aggregate function in a spreadsheet where we can find average,sum,mode,max,min,sorting from largest to smallest or either way. By using these spreadsheet functions we can view the results.
