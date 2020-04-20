@@ -27,15 +27,13 @@
                   These libraries are needed for our output because we want to be able to represent our data 
                   effectively.
         ◦ Draft the signatures and docstrings of the designed classes/methods/functions
-	  ```
           The function takes in a csv file and counts how many Airbnb listings are in each neighborhood group
           Input: filename (csv file)
           Returns: Dictionary - keys: Neighborhood group name (string)
               values: total listings (integer)
-          ```
-          I. total_listings_in_neighborhood(filename) return dictionary
-         II. No imports needed for this function
-        III. air_bnb.csv
+          i. total_listings_in_neighborhood(filename) return dictionary
+         ii. No imports needed for this function
+        iii. air_bnb.csv
 
     def average_neighborhood_info(filename) - Carlo Capuz
         ◦ Calculates the average price, availability, number of nights, and number of reviews.
@@ -62,13 +60,11 @@
                 • It’s needed on our output because it’s more organized and helpful with data representation and 
                   visualization.
         ◦ Draft the signatures and docstrings of the designed classes/methods/functions
-          ```
           The function calculates the average price, average number of reviews, and average availability per year of the 
           listings of each neighborhood.
           Input: filename - csv file that contains the Airbnb listings information
           Output: Dictionary - keys (string) - neighborhood and the values (integer) - average number of reviews, price, 
           and availability of listings in that neighborhood
-          ```
           i. average_neighborhood_info, filename, and dictionary
          ii. No imports needed
         iii. Air_bnb.csv
