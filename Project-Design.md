@@ -1,10 +1,10 @@
 2. Implementation Design
-        def total_listings_in_neighborhood_group(filename) - Carlo Capuz
-            * Counts the total Airbnb listing in a neighborhood
-            * This method will utilize the accumulation pattern to construct its output.
+      def total_listings_in_neighborhood_group(filename) - Carlo Capuz
+             Counts the total Airbnb listing in a neighborhood
+            * This method will utilize the accumulation pattern to construct its output
                 I. What's the input? 
                     * Where does it come from?
-                        A. The input is a filename that contains the whole data. It comes from an argument passed in by 
+                       *  A. The input is a filename that contains the whole data. It comes from an argument passed in by 
                             the caller of this method.
                     * How is the data organized and represented?
                         A. The data will be organized by counting the total listing on each neighborhood group and it will 
