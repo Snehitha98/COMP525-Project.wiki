@@ -189,7 +189,7 @@
      • To verify : Excel 
         - Use Sort to sort the data based on neighborhood
         - Use MAX function to find the highest reviewed listing of each neighborhood .
-    iv.average_price_by_room_type
+    iv.average_price_by_room_type()
        • testcase1 has csv file with one entry named avgprice1.csv which is obtained from the original 
          air_bnb.csv.
        • testcase2 has csv file with five entries named avgprice2.csv which is obtained from the original 
