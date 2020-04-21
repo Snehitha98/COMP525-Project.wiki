@@ -169,16 +169,19 @@
 
    i.total_listings_in_neighborhood_group()
      filename = ‘air_bnb.csv’
-     •Testing 1 key:
-        result_total = total_listings_in_neighborhood_group(filename)
-        print(result_total[‘Brooklyn’])  #Output will say how many listings there are in Brooklyn
-     •To Verify:
-        Excel - Use COUNTIF() to count the neighborhood groups.
+     • Testing 1 key and whole data:
+         result_total = total_listings_in_neighborhood_group(filename)
+         print(result_total[‘Brooklyn’])  #Output will say how many listings there are in Brooklyn
+         print(result_total) # Output will say how many listings there are in each neighborhood groups
+     • To Verify:
+         Excel - Use COUNTIF() to count the neighborhood groups.
    ii.average_neighborhood_info()
-       result_info = average_neighborhood_info(filename)
-       print(result_info[‘Kensington]) #Output will display average price, average number of reviews and average 
-       availability of this neighborhood.
-       •To Verify:
+     • Testing 1 key and whole data:
+         result_info = average_neighborhood_info(filename)
+         print(result_info[‘Kensington]) # Output will display average price, average number of reviews and average 
+         availability of this neighborhood.
+         print(result_info) # This will display all the neighborhoods' average price, number of reviews and availability
+     • To Verify:
          Excel - Use AVG() to get the average of the price
    iii.highest_reviewed_listing()
      • testcase1 has csv file with one entry named listing1.csv which is obtained from the original air_bnb.csv.
