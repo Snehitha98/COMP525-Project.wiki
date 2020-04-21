@@ -1,4 +1,32 @@
 2. Implementation Design
+
+    def highest_reviewed_listing(filename) – Snehitha Mamidi
+        ◦ Produces the listing’s info of name, price, neighborhood of neighborhood group which has highest number of reviews.
+         ◦ We will be using class named NYAirbnbListing which is used to implement this method. This method uses the accumulation pattern and iteration over strings, lists and dictionaries to produce the result.
+            i. What's the input? 
+                • Where does it come from?
+                    A. The input is the filename which contains the data of Airbnb listings. It comes from an argument passed in by the caller of this method.
+                • How is the data organized and represented?
+                    A. The input is a csv file, which contains strings separated by commas. The data is sorted based on the number of reviews and produces the listings info based on maximum number of reviews of that neighborhood group. The data represented as a dictionary.
+           ii. What’s the output?
+                • If a return value:
+                    A. The data type of the return value is a dictionary.
+                    B. There is no method or function that takes this output as an input.
+                • If data written to the standard output or an external text file
+                    A. The data will be represented as a dictionary whose data is organized based on maximum number of reviews and produces the listings info of that neighborhood group. The data will be written to the standard output.
+          iii. Python Libraries that will help with the transformation.
+                • We will be using Altair library to represent the data effectively. For this function we will be creating a bar graph which shows the highest number of reviews of each neighborhood group. We will be using pandas in order to represent the data in an organized manner.
+                • These libraries are needed to produce the output because these makes the data visualize more effectively.
+        ◦ Draft the signatures and docstrings of the designed classes/methods/functions
+          The function produces the listings details of name, price, neighborhood which has highest number of reviews of that neighborhood group.
+          Input: filename that has the name of the csv file which contains Airbnb listings.
+          Returns: Dictionary 
+              keys: string - neighborhood group
+              values: list - name, price, neighborhood of that neighborhood group
+          i. highest_reviewed_listing(filename) returns dictionary
+         ii. No imports needed for this function
+        iii. air_bnb.csv
+       
     def total_listings_in_neighborhood_group(filename) - Carlo Capuz
         ◦ Counts the total Airbnb listing in a neighborhood
         ◦ This method will utilize the accumulation pattern to construct its output
