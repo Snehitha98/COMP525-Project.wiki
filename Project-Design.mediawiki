@@ -54,6 +54,44 @@
           ii. No imports needed for this method.
           iii. data source/file that is going to be processed is air_bnb.csv
 
+   def average_price_by_room_type(filename) – Snehitha Mamidi
+       ◦ Calculates the average price of each room type for each neighborhood group.
+       ◦ We will be using class named NYAirbnbListing which is used to implement this method. This method uses 
+         the accumulation pattern and iteration over strings, lists and dictionaries to produce the result.
+            1. What's the input?
+                • Where does it come from?
+                    A. The input is the filename which contains the data of Airbnb listings. It comes from an 
+                        argument passed in by the caller of this method.
+                • How is the data organized and represented?
+                    A. The input is a csv file, which contains strings separated by commas. The data is sorted 
+                       based on room type and calculates the average price of each room type of particular 
+                       neighborhood group. The data represented as a dictionary.
+             2. What's the output?
+                • If a return value:
+                    A. The data type of the return value is a dictionary.
+                    B. There is no method or function that takes this output as an input.
+                • If data written to the standard output or an external text file
+                    A. The data will be represented as a dictionary whose data is organized based on average 
+                       price of room type of each neighborhood group. The data is written to the standard 
+                       output.
+            3. What other Python library module/class/method/function will help with transformation?
+                • We will be using Altair library to represent the data effectively. For this function we will 
+                  be creating a bar graph which shows the average price of each room type based on neighborhood 
+                  group. We will be using pandas in order to represent the data in an organized manner.
+                • These libraries are needed to produce the output because these makes the data visualize more 
+                  effectively.
+        ◦ Draft the signatures and docstrings of the designed classes/methods/functions
+          Calculates the average price of room type of each neighborhood group
+          Input : filename that has the name of the csv file which contains Airbnb listings.
+          Returns Dictionary
+               keys : string - room type
+               values : Dictionary
+                          keys : string – neighborhood group
+                          values : integer – average price 
+          i. average_price_by_room_type(filename) returns dictionary
+          ii. We will import statistics in order to calculate the average price.
+          iii. data source/file that is going to be processed is air_bnb.csv
+
 
 
     def total_listings_in_neighborhood_group(filename) - Carlo Capuz
