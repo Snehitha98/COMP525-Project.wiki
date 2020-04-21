@@ -166,16 +166,37 @@
 
 
 3. Testing Cases - Carlo Capuz
-filename = ‘air_bnb.csv’
 
-•Testing 1 key:
-result_total = total_listings_in_neighborhood_group(filename)
-print(result_total[‘Brooklyn’])  #Output will say how many listings there are in Brooklyn
-
-result_info = average_neighborhood_info(filename)
-print(result_info[‘Kensington]) #Output will display average price, average number of reviews and average availability of this neighborhood.
-
-•To Verify:
-Excel - Use COUNTIF() to count the neighborhood groups.
-Excel - Use AVG() to get the average of the price
+   i.total_listings_in_neighborhood_group()
+     filename = ‘air_bnb.csv’
+     •Testing 1 key:
+        result_total = total_listings_in_neighborhood_group(filename)
+        print(result_total[‘Brooklyn’])  #Output will say how many listings there are in Brooklyn
+     •To Verify:
+        Excel - Use COUNTIF() to count the neighborhood groups.
+   ii.average_neighborhood_info()
+       result_info = average_neighborhood_info(filename)
+       print(result_info[‘Kensington]) #Output will display average price, average number of reviews and average 
+       availability of this neighborhood.
+       •To Verify:
+         Excel - Use AVG() to get the average of the price
+   iii.highest_reviewed_listing()
+     • testcase1 has csv file with one entry named listing1.csv which is obtained from the original air_bnb.csv.
+     • testcase2 has csv file with five entries named listing2.csv which is obtained from the original 
+       air_bnb.csv.
+     • testcase3 produces the info of highest reviewed one of the neighborhood group ‘Manhattan’ in the csv file 
+       air_bnb.
+     • To verify : Excel 
+        - Use Sort to sort the data based on neighborhood
+        - Use MAX function to find the highest reviewed listing of each neighborhood .
+    iv.average_price_by_room_type
+       • testcase1 has csv file with one entry named avgprice1.csv which is obtained from the original 
+         air_bnb.csv.
+       • testcase2 has csv file with five entries named avgprice2.csv which is obtained from the original 
+         air_bnb.csv.
+       • Testcase3 displays the average price of the room type ‘Private room’ in the csv file air_bnb
+       • To verify : Excel 
+           -  Use Sort to sort the data based on room type 
+           -  Use Sort to sort the data based on neighborhood group of each room type
+           -  Use AVERAGE function to calculate the average price 
 
