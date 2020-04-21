@@ -19,7 +19,7 @@
     def highest_reviewed_listing(filename) – Snehitha Mamidi
        ◦ Produces the listing’s info of name, price, neighborhood of neighborhood group which has highest number 
          of reviews.
-       ◦ We will be using class named NYAirbnbListing which is used to implement this method. This method uses 
+       ◦ We will be using class named NYCAirbnbListing which is used to implement this method. This method uses 
          the accumulation pattern and iteration over strings, lists and dictionaries to produce the result.
             1. What's the input?
                 • Where does it come from?
@@ -56,7 +56,7 @@
 
    def average_price_by_room_type(filename) – Snehitha Mamidi
        ◦ Calculates the average price of each room type for each neighborhood group.
-       ◦ We will be using class named NYAirbnbListing which is used to implement this method. This method uses 
+       ◦ We will be using class named NYCAirbnbListing which is used to implement this method. This method uses 
          the accumulation pattern and iteration over strings, lists and dictionaries to produce the result.
             1. What's the input?
                 • Where does it come from?
