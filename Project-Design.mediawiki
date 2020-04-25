@@ -10,8 +10,8 @@
         Sorts the data based on the neighborhood group and calculates the total number of listings of that 
         neighborhood group and produces the result as a dictionary.
    ◦ average_neighborhood_info() 
-        Sorts the data based on neighborhood and calculates the average price, average number of reviews, 
-        average availability of listings based on the neighborhood and presents the output as a dictionary.
+        Sorts the data based on neighborhood and calculates the average price of listings based on the neighborhood and 
+        presents the output as a dictionary.
 
 2. Implementation Design
    
@@ -138,7 +138,7 @@
            ii. What's the output? 
                 • If a return value: 
                     A. The data type of the return value is a dictionary, where the keys are strings representing the 
-                       neighborhood and the values are lists of average price and number of reviews.
+                       neighborhood and the value is the average price.
                     B. There will be no other methods that will take the output of this method for their input.
                 • If data written to the standard output or an external text file
                     A. The data will be represented as a dictionary, where it’s organized by the average values of each 
@@ -174,9 +174,8 @@
    ii.average_neighborhood_info()
      • Testing 1 key and whole data:
          result_info = average_neighborhood_info(filename)
-         print(result_info[‘Kensington]) # Output will display average price, average number of reviews and average 
-         availability of this neighborhood.
-         print(result_info) # This will display all the neighborhoods' average price, number of reviews and availability
+         print(result_info[‘Kensington]) # Output will display average price of this neighborhood.
+         print(result_info) # This will display all the neighborhoods' average price
      • To Verify:
          Excel - Use AVG() to get the average of the price
    iii.highest_reviewed_listing()
