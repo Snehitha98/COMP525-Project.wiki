@@ -196,6 +196,5 @@
        • Testcase3 displays the average price of the room type ‘Private room’ in the csv file air_bnb
        • To verify : Excel 
            -  Use Sort to sort the data based on room type 
-           -  Use Sort to sort the data based on neighborhood group of each room type
            -  Use AVERAGE function to calculate the average price 
 
