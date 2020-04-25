@@ -154,8 +154,8 @@
           The function calculates the average price, average number of reviews, and average availability per year of the 
           listings of each neighborhood.
           Input: filename - csv file that contains the Airbnb listings information
-          Output: Dictionary - keys (string) - neighborhood and the values (integer) - average number of reviews, price, 
-          and availability of listings in that neighborhood
+          Output: Dictionary - keys (string) - neighborhood and the values (integer) - average price of listings in that 
+                  neighborhood.
           i. average_neighborhood_info, filename, and dictionary
          ii. No imports needed
         iii. Air_bnb.csv
