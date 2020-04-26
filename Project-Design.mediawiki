@@ -126,8 +126,8 @@
          ii. No imports needed for this function
         iii. air_bnb.csv
 
-    def average_neighborhood_info(filename) - Carlo Capuz
-        ◦ Calculates the average price, availability, number of nights, and number of reviews.
+    def average_neighborhood_price(filename) - Carlo Capuz
+        ◦ Calculates the average price of a neighborhood's listings.
         ◦ This method utilizes the accumulation pattern to organize and construct its result.
             i. What’s the input?
                 • Where does it come from?
@@ -151,12 +151,11 @@
                 • It’s needed on our output because it’s more organized and helpful with data representation and 
                   visualization.
         ◦ Draft the signatures and docstrings of the designed classes/methods/functions
-          The function calculates the average price, average number of reviews, and average availability per year of the 
-          listings of each neighborhood.
+          The function calculates the average price of the listings of each neighborhood.
           Input: filename - csv file that contains the Airbnb listings information
           Output: Dictionary - keys (string) - neighborhood and the values (integer) - average price of listings in that 
                   neighborhood.
-          i. average_neighborhood_info, filename, and dictionary
+          i. average_neighborhood_price, filename, and dictionary
          ii. No imports needed
         iii. Air_bnb.csv
 
@@ -171,9 +170,9 @@
          print(result_total) # Output will say how many listings there are in each neighborhood groups
      • To Verify:
          Excel - Use COUNTIF() to count the neighborhood groups.
-   ii.average_neighborhood_info()
+   ii.average_neighborhood_price()
      • Testing 1 key and whole data:
-         result_info = average_neighborhood_info(filename)
+         result_info = average_neighborhood_price(filename)
          print(result_info[‘Kensington]) # Output will display average price of this neighborhood.
          print(result_info) # This will display all the neighborhoods' average price
      • To Verify:
