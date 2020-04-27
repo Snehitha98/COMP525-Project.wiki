@@ -1,6 +1,6 @@
 ## Functional Diagram and Data Flow - Carlo Capuz
 ![Functional Diagram and Data Flow](https://docs.google.com/drawings/d/e/2PACX-1vTDVGHiiWcVhFhrpbAT4MWk9CP9uQP3x3zzFYmesWC_INyHfmwgZImPfsJhubpHzNcCxQDDlGOVmaj_/pub?w=1426&h=585)
-## Implementation
+## Implementation - Carlo Capuz and Snehitha Mamidi
 * GitHub repo: 2020-spring-comp-525/carlo-snehitha
 * GitHub url: https://github.com/2020-spring-comp-525/carlo-snehitha
 ```
