@@ -75,7 +75,7 @@ def average_price_by_room_type(cls, filename):
                     contains Airbnb listings.
         Returns Dictionary
            keys : string – room type
-           values : integer - average price
+           values : float - average price
         """
 ```
 ### Description about carlo.py module:
@@ -129,7 +129,7 @@ def  average_neighborhood_price(cls, filename):
         Input : filename - csv file that contains the Airbnb listings information
         Returns Dictionary
            keys : (string) - neighborhood
-           values : (integer) - average price of listings in that 
+           values : (float) - average price of listings in that 
                          neighborhood
 
         """
