@@ -575,8 +575,3 @@ FILE
 * Transition to Jupyterlab and implementation of pandas will have no problems
 * Altair visualizations run and encode properly
 * Project will be completed on time
-### Immediate Further Development
-* Finish implementing design for average_price_by_room_type().
-* Finish test module for average_price_by_room_type() and average_neighborhood_price().
-* Once output is verified to be correct, change the output to write to a csv file so we can use pandas DataFrame to be able to represent data effectively.
-* Use the Altair package to visualize data.
