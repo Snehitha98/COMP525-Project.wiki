@@ -37,11 +37,7 @@
                        number of reviews and produces the listings info of that neighborhood group. The data 
                        will be written to the standard output.
             3. What other Python library module/class/method/function will help with transformation?
-                • We will be using Altair library to represent the data effectively. For this function we will 
-                  be creating a bar graph which shows the highest number of reviews of each neighborhood group. 
-                  We will be using pandas in order to represent the data in an organized manner.
-                • These libraries are needed to produce the output because these makes the data visualize more 
-                  effectively.
+                • We will be using pandas in order to represent the data in an organized manner.
         ◦ Draft the signatures and docstrings of the designed classes/methods/functions
           The function produces the listings details of name, price, neighborhood which has highest number of 
           reviews of that neighborhood group.
@@ -50,7 +46,7 @@
                keys : string - neighborhood group
                values : list - name, price, neighborhood of that neighborhood group
           i. highest_reviewed_listing(filename) returns dictionary
-          ii. No imports needed for this method.
+          ii. we will import csv to write the output a csv file
           iii. data source/file that is going to be processed is air_bnb.csv
 
    def average_price_by_room_type(filename) – Snehitha Mamidi
@@ -85,7 +81,7 @@
                keys : string - room type
                values : integer - average price 
           i. average_price_by_room_type(filename) returns dictionary
-          ii. We will import statistics in order to calculate the average price.
+          ii. We will import statistics in order to calculate the average price and we will import csv to write the output a csv file
           iii. data source/file that is going to be processed is air_bnb.csv
 
 
@@ -123,7 +119,7 @@
           Returns: Dictionary - keys: Neighborhood group name (string)
               values: total listings (integer)
           i. total_listings_in_neighborhood(filename) return dictionary
-         ii. No imports needed for this function
+         ii. we will import csv to write the output a csv file
         iii. air_bnb.csv
 
     def average_neighborhood_price(filename) - Carlo Capuz
@@ -156,7 +152,7 @@
           Output: Dictionary - keys (string) - neighborhood and the values (integer) - average price of listings in that 
                   neighborhood.
           i. average_neighborhood_price, filename, and dictionary
-         ii. No imports needed
+         ii. We will import statistics in order to calculate the average price and we will import csv to write the output a csv file
         iii. Air_bnb.csv
 
 
