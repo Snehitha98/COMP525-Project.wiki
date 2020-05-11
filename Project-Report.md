@@ -42,6 +42,8 @@ class NYCAirbnbListings():
   3. Third accumulation pattern is to find the name, price and neighborhood which has maximum number of reviews 
      for each neighborhood group.
 * This method returns result as a dictionary whose keys are neighborhood group and values are list of name, price, neighborhood which has maximum number of reviews of that unique neighborhood group. 
+* This method writes the output to a csv file,for this we import csv.
+* we used the output csv file in jupyter notebook to get the output in data frame by importing pandas.
 * There are no other methods that takes this output as their input.
 
 _Docstring:_
@@ -64,7 +66,9 @@ def highest_reviewed_listing(cls, filename):
     2. Second accumulation pattern is to calculate the average price.
 * We import statistics to calculate the mean for the prices of each room type.
 * It returns result as a dictionary whose keys are room type and values are average price for each room type.
+* This method writes the output to a csv file,for this we import csv. 
 * There are no other methods that takes this output as their input.
+* we used the output csv file in jupyter notebook to get the output in data frame by importing pandas and also altair package to get the bar graph between neighborhood group and average price.
 
 _Docstring:_
 ```
@@ -75,7 +79,7 @@ def average_price_by_room_type(cls, filename):
                     contains Airbnb listings.
         Returns Dictionary
            keys : string – room type
-           values : float - average price
+           values : integer - average price
         """
 ```
 ### Description about carlo.py module:
@@ -96,9 +100,10 @@ class NYCAirbnbListings():
 **Method 1 :total_listings_in_neighborhood_group()**
 * This method takes csv file as input and calculates the total number of listings in neighborhood group.
 * This method uses accumulation pattern and iteration over dictionary.
-* This method writes the output to a csv file
+* This method writes the output to a csv file,for this we import csv. 
 * It returns result as a dictionary whose keys are neighborhood group and values are number of listings for that neighborhood group.
 * There are no other methods that takes this output as their input.
+* we used the output csv file in jupyter notebook to get the output in data frame by importing pandas and also altair package to get the bar graph between neighbourhood group and total listings..
 
 _Docstring:_
 ```
@@ -118,9 +123,10 @@ def  total_listings_in_neighborhood_group(cls, filename):
     1. First accumulation pattern is to store all the prices in a list of each neighborhood.
     2. Second accumulation pattern is to calculate average price for that neighborhood.
 * We import statistics to calculate mean of the prices of each neighborhood.
-* This method writes the output to a csv file
+* This method writes the output to a csv file,for this we import csv. 
 * It returns the result as a dictionary whose keys are neighborhood and values are average price of listings in that particular neighborhood.
 * There are no other methods that takes this output as their input.
+* we used the output csv file in jupyter notebook to get the output in data frame by importing pandas and also altair package to get the bar graph between neighborhood and average price.
 
 _Docstring:_
 ```
@@ -131,7 +137,7 @@ def  average_neighborhood_price(cls, filename):
         Input : filename - csv file that contains the Airbnb listings information
         Returns Dictionary
            keys : (string) - neighborhood
-           values : (float) - average price of listings in that 
+           values : (integer) - average price of listings in that 
                          neighborhood
 
         """
@@ -440,106 +446,120 @@ Same process is repeated for all the methods.
 ## Implementation - Carlo Capuz and Snehitha Mamidi
 * GitHub repo: 2020-spring-comp-525/carlo-snehitha
 * GitHub url: https://github.com/2020-spring-comp-525/carlo-snehitha
-```
-$pydoc snehitha
-Help on module snehitha:
-NAME
-	snehitha
-DESCRIPTION
-	snehitha.py
-	Contains methods that will process the air_bnb dataset
-	Snehitha Mamidi
-	Created date : 4/18/2020
-	updated date : 4/25/2020
-CLASSES
-	builtins.object
-        NYCAirbnbListings
-	class NYCAirbnbListings(builtins.object)
- 	|  Contains functions that transforms data from the Airbnb dataset.
- 	| 
- 	|  Class methods defined here:
- 	| 
- 	|  average_price_by_room_type(filename) from builtins.type
- 	|  	Calculates the average price of room type of each neighborhood group.
- 	|  	Input : filename that has the name of the csv file which
- 	|          	contains Airbnb listings.
-     |      Returns Dictionary
- 	|     	keys : string – room type
- 	|     	values : integer - average price
- 	| 
- 	|  highest_reviewed_listing(filename) from builtins.type
- 	|  	The function produces the listings details of name, price,neighborhood
- 	|  	which has highest number of reviews of that neighborhood group.
- 	|  	Input : filename that has the name of the csv file which
- 	|          	contains Airbnb listings.
- 	|  	Returns Dictionary
- 	|     	keys : string - neighborhood group
- 	|     	values : list - name, price, neighborhood of that neighborhood group
- 	| 
- 	|  ----------------------------------------------------------------------
- 	|  Data descriptors defined here:
- 	| 
- 	|  __dict__
- 	|  	dictionary for instance variables (if defined)
- 	| 
- 	|  __weakref__
- 	|  	list of weak references to the object (if defined)
- 
-FUNCTIONS
-	main()
-    	Contains testing cases for the two methods of NYCAirbnbListings() class
-FILE
-    /home/unhmguest/Desktop/comp525/pp/problems/snehitha.py
 
-$pydoc carlo
-Help on module carlo:
- NAME
-	carlo
+* go to comp525 directory, next to project folder and then to problems package and type below command to get pydoc documentation.
+$ pydoc snehitha
+```
+Help on module snehitha:
+
+NAME
+    snehitha
+
 DESCRIPTION
-	carlo.py
-	Contains methods that will process the air_bnb dataset
-	Carlo Capuz
-	Created 4/18/2020
+    snehitha.py
+    Contains methods that will process the air_bnb dataset
+    Snehitha Mamidi
+    Created date : 4/18/2020
+    updated date : 5/06/2020
+
 CLASSES
-	builtins.object
+    builtins.object
         NYCAirbnbListings
-	class NYCAirbnbListings(builtins.object)
- 	|  Contains functions that transform data from the Airbnb dataset.
- 	| 
- 	|  Class methods defined here:
- 	| 
- 	|  average_neighborhood_info(filename) from builtins.type
- 	|  	The function calculates the average price, average number of reviews,
- 	|      	and average availability per year of the listings of each
- 	|      	neighborhood
- 	|      Input: filename - csv file that contains the Airbnb listings
- 	|      	information
- 	|  	Returns: Dictionary
- 	|      	keys (string) - neighborhood
- 	|      	values (integer) - average number of reviews, price,
- 	|       	   and availability of listings in that neighborhood
- 	| 
- 	|  total_listings_in_neighborhood_group(filename) from builtins.type
- 	|  	The function takes in a csv file and counts how many Airbnb listings
- 	|      	are in each neighborhood group
- 	|  	Input: filename (csv file)
- 	|  	Returns: Dictionary
- 	|  	keys: Neighborhood group name (string)
- 	|      	values: total listings (integer)
- 	| 
- 	|  ----------------------------------------------------------------------
- 	|  Data descriptors defined here:
- 	| 
- 	|  __dict__
- 	|  	dictionary for instance variables (if defined)
- 	| 
- 	|  __weakref__
- 	|  	list of weak references to the object (if defined)
+    
+    class NYCAirbnbListings(builtins.object)
+     |  Contains functions that transforms data from the Airbnb dataset.
+     |  
+     |  Class methods defined here:
+     |  
+     |  average_price_by_room_type(filename) from builtins.type
+     |      Calculates the average price of room type of each neighborhood group.
+     |      Input : filename that has the name of the csv file which
+     |              contains Airbnb listings.
+     |      Returns Dictionary
+     |         keys : string – room type
+     |         values : integer – average price
+     |  
+     |  highest_reviewed_listing(filename) from builtins.type
+     |      The function produces the listings details of name, price,neighborhood
+     |      which has highest number of reviews of that neighborhood group.
+     |      Input : filename that has the name of the csv file which
+     |              contains Airbnb listings.
+     |      Returns Dictionary
+     |         keys : string - neighborhood group
+     |         values : list - name, price, neighborhood of that neighborhood group
+     |  
+     |  ----------------------------------------------------------------------
+     |  Data descriptors defined here:
+     |  
+     |  __dict__
+     |      dictionary for instance variables (if defined)
+     |  
+     |  __weakref__
+     |      list of weak references to the object (if defined)
+
 FUNCTIONS
-	main()
-    	Contains testing cases for the two methods of NYCAirbnbListings() class
+    main()
+        Contains testing cases for the two methods of NYCAirbnbListings() class
+
 FILE
-    /home/unhmguest/Desktop/comp525/pp/problems/carlo.py
+    /home/unhmguest/Desktop/comp525/project/problems/snehitha.py
+```  
+$ pydoc carlo
+```
+Help on module carlo:
+
+NAME
+    carlo
+
+DESCRIPTION
+    carlo.py
+    Contains methods that will process the air_bnb dataset
+    Carlo Capuz
+    Created 4/18/2020
+    Updated 4/24/2020
+
+CLASSES
+    builtins.object
+        NYCAirbnbListings
+    
+    class NYCAirbnbListings(builtins.object)
+     |  Contains functions that transforms data from the Airbnb dataset.
+     |  
+     |  Class methods defined here:
+     |  
+     |  average_neighborhood_price(filename) from builtins.type
+     |      The function calculates the average price of the listings of each
+     |          neighborhood
+     |      Input: filename - csv file that contains the Airbnb listings
+     |          information
+     |      Returns: Dictionary
+     |          keys (string) - neighborhood
+     |          values (integer) - average price of the neighborhood
+     |  
+     |  total_listings_in_neighborhood_group(filename) from builtins.type
+     |      The function takes in a csv file and counts how many Airbnb listings
+     |          are in each neighborhood group
+     |      Input: filename (csv file)
+     |      Returns: Dictionary
+     |      keys: Neighborhood group name (string)
+     |          values: total listings (integer)
+     |  
+     |  ----------------------------------------------------------------------
+     |  Data descriptors defined here:
+     |  
+     |  __dict__
+     |      dictionary for instance variables (if defined)
+     |  
+     |  __weakref__
+     |      list of weak references to the object (if defined)
+
+FUNCTIONS
+    main()
+        Contains testing cases for the two methods of NYCAirbnbListings() class
+
+FILE
+    /home/unhmguest/Desktop/comp525/project/problems/carlo.py
+
 ```
 
 ## **Evaluation** - Carlo Capuz
