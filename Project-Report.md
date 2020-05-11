@@ -96,6 +96,7 @@ class NYCAirbnbListings():
 **Method 1 :total_listings_in_neighborhood_group()**
 * This method takes csv file as input and calculates the total number of listings in neighborhood group.
 * This method uses accumulation pattern and iteration over dictionary.
+* This method writes the output to a csv file
 * It returns result as a dictionary whose keys are neighborhood group and values are number of listings for that neighborhood group.
 * There are no other methods that takes this output as their input.
 
@@ -117,6 +118,7 @@ def  total_listings_in_neighborhood_group(cls, filename):
     1. First accumulation pattern is to store all the prices in a list of each neighborhood.
     2. Second accumulation pattern is to calculate average price for that neighborhood.
 * We import statistics to calculate mean of the prices of each neighborhood.
+* This method writes the output to a csv file
 * It returns the result as a dictionary whose keys are neighborhood and values are average price of listings in that particular neighborhood.
 * There are no other methods that takes this output as their input.
 
@@ -542,9 +544,12 @@ FILE
 
 ## **Evaluation** - Carlo Capuz
 ### What Works and Scope Assumptions
-* Every method works and is verified for correct output
+* All methods work and is verified for correct output
 * Test modules run successfully
 * All modules satisfy Pylint
+* All methods write to a csv file correctly
+* All notebooks render properly on GitHub
+* All charts are organized and displayed properly
 ##### Assumptions:
 * Encoding will be fine in Jupyterlab
 * Transition to Jupyterlab and implementation of pandas will have no problems
